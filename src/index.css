@@ -1,0 +1,133 @@
+/* Geist Font - Variable font for all weights */
+@font-face {
+  font-family: 'GeneralSans';
+  src: url('/fonts/Geist-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GeneralSans';
+  src: url('/fonts/Geist-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GeneralSans';
+  src: url('/fonts/Geist-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GeneralSans';
+  src: url('/fonts/Geist-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 20 6% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 20 6% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 6% 10%;
+    --primary: 22 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 20 6% 10%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 20 6% 90%;
+    --muted-foreground: 20 6% 26%;
+    --accent: 20 6% 90%;
+    --accent-foreground: 20 6% 10%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 24 6% 83%;
+    --input: 24 6% 83%;
+    --ring: 22 100% 50%;
+    --radius: 10px;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-white text-dark;
+    font-family: 'GeneralSans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'GeneralSans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  ::selection {
+    background-color: rgba(255, 88, 0, 0.2);
+    color: #1c1917;
+  }
+}
+
+@layer components {
+  .container-monument {
+    @apply w-full mx-auto px-4 md:px-6 lg:px-8 xl:px-12;
+    max-width: 1440px;
+  }
+
+  .section-padding-xl {
+    @apply py-section-xl;
+  }
+
+  .section-padding-l {
+    @apply py-section-l;
+  }
+
+  .section-padding-m {
+    @apply py-section-m;
+  }
+
+  .section-padding-s {
+    @apply py-section-s;
+  }
+
+  .heading-reveal-wrapper {
+    @apply overflow-hidden;
+  }
+
+  .heading-reveal-inner {
+    @apply translate-y-full;
+  }
+
+  .frosted-glass {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .font-inter {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+}
